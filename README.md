@@ -1,2 +1,6 @@
-## Antonio Piñero Pérez, Fullstack Dev rookie 
-↪️ [ Python | WSL/Linux | SQL ] 👨‍💻
+## Fullstack Dev rookie 😄
+💠Lenguajes de programación / Coding languages:
+↪️ Python | WSL/Linux | SQL | JavaScript
+-----------------------------------------------
+💠Lenguaje de marcas (maquetado) / Markup language:
+↪️ HTML | CSS 
